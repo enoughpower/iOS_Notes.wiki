@@ -1,1 +1,1 @@
-Welcome to the iOS_Notes wiki!
+## ParallaxEffect效果(iOS7)
