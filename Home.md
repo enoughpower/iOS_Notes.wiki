@@ -1,7 +1,7 @@
 #### [ParallaxEffect效果(iOS7)](https://github.com/enoughpower/iOS_Notes/wiki/ParallaxEffect%E6%95%88%E6%9E%9C)
 #### [常用宏定义](https://github.com/enoughpower/iOS_Notes/wiki/常用宏定义)
 #### [UITabBar设置相关](https://github.com/enoughpower/iOS_Notes/wiki/UITabBar设置相关)
-#### [iOS 给任意view设置渐变色背景](https://github.com/enoughpower/iOS_Notes/wiki/iOS 给任意view设置渐变色背景)
+#### [iOS 给任意view设置渐变色背景](https://github.com/enoughpower/iOS_Notes/wiki/iOS给任意view设置渐变色背景)
 #### [iOS设置label中一部分string的字体,颜色](https://github.com/enoughpower/iOS_Notes/wiki/iOS设置label中一部分string的字体,颜色)
 #### [iOS应用程序中打开设备设置界面及其中某指定的选项界面](https://github.com/enoughpower/iOS_Notes/wiki/iOS应用程序中打开设备设置界面及其中某指定的选项界面)
 #### [高德百度坐标系转换方法](https://github.com/enoughpower/iOS_Notes/wiki/高德百度坐标系转换方法)
