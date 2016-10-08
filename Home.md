@@ -6,4 +6,4 @@
 #### [iOS应用程序中打开设备设置界面及其中某指定的选项界面](https://github.com/enoughpower/iOS_Notes/wiki/iOS应用程序中打开设备设置界面及其中某指定的选项界面)
 #### [高德百度坐标系转换方法](https://github.com/enoughpower/iOS_Notes/wiki/高德百度坐标系转换方法)
 #### [iOS格式化数字为带千位分隔的字符串](https://github.com/enoughpower/iOS_Notes/wiki/iOS格式化数字为带千位分隔的字符串)
-#### [iOS10注册远程推送方法](https://github.com/enoughpower/iOS_Notes/wiki/iOS10注册远程推送方法))
+#### [iOS10注册远程推送方法](https://github.com/enoughpower/iOS_Notes/wiki/iOS10注册远程推送方法)
