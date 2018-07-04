@@ -8,4 +8,4 @@
 #### [iOS格式化数字为带千位分隔的字符串](https://github.com/enoughpower/iOS_Notes/wiki/iOS格式化数字为带千位分隔的字符串)
 #### [iOS10注册远程推送方法](https://github.com/enoughpower/iOS_Notes/wiki/iOS10注册远程推送方法)
 #### [iOS收集崩溃信息一点思考](https://github.com/enoughpower/iOS_Notes/wiki/iOS收集崩溃信息一点思考)
-#### [设置UITextViewLinkText颜色](https://github.com/enoughpower/iOS_Notes/wiki/设置UITextViewLinkText颜色)
+#### [设置UITextViewLinkText颜色](https://github.com/enoughpower/iOS_Notes/wiki/设置UITextView-LinkText颜色)
